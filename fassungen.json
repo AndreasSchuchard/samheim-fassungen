@@ -1,0 +1,11 @@
+{
+ "produkt": "Samheim Dokumente",
+ "fassung": "0.7.2",
+ "erstellt": "2026-12-14T12:43:17+00:00",
+ "paket": {
+  "datei": "samheim-dokumente-0.7.2.tgz",
+  "sha256": "141220af99fc1a1425600729680696eedb5ebdf47986ce0b4a4cdefbb1fa5248",
+  "bytes": 311516
+ },
+ "image": "ghcr.io/andreasschuchard/samheim-dokumente:0.7.2@sha256:4cd61496e251e90b28220c0dca4e264086a16e02287b07f54e1442753a9eff32"
+}
